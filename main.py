@@ -77,7 +77,7 @@ def E(st):
 			r,c=divmod(f,8);fb=1<<f
 			v+=sg*(300+6*(7-(abs(2*r-7)+abs(2*c-7))//2)if fb&km else 100+5*abs(r-home))
 	return v if not s else-v
-LIM=6000;M=100000;I=1<<30;T={};H={};N=0
+LIM=20000;M=100000;I=1<<30;T={};H={};N=0
 class X(Exception):pass
 def A(st,d,a,b,ply):
 	global N
@@ -103,7 +103,7 @@ def A(st,d,a,b,ply):
 	return best
 def C(st,legal=None):
 	global T,H,N
-	T={};H={};N=0
+	N=0
 	if type(st)==str:st=P(st)
 	ms=G(st)
 	if legal:
